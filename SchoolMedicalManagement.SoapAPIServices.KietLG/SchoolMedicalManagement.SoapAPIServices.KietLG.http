@@ -1,0 +1,6 @@
+@SchoolMedicalManagement.SoapAPIServices.KietLG_HostAddress = http://localhost:5051
+
+GET {{SchoolMedicalManagement.SoapAPIServices.KietLG_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

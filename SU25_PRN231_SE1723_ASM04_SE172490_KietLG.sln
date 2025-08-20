@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolMedicalManagement.Repositories.KietLG", "SchoolMedicalManagement.Repositories.KietLG\SchoolMedicalManagement.Repositories.KietLG.csproj", "{F2410E90-FD94-D733-E977-1746FE51B4C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolMedicalManagement.Services.KietLG", "SchoolMedicalManagement.Services.KietLG\SchoolMedicalManagement.Services.KietLG.csproj", "{38E04FF4-4362-C74B-8F43-94996E8BDF13}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolMedicalManagement.SoapAPIServices.KietLG", "SchoolMedicalManagement.SoapAPIServices.KietLG\SchoolMedicalManagement.SoapAPIServices.KietLG.csproj", "{E646E415-C727-4004-A1F6-219734E74A49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolMedicalManagement.SoapClients.ConsoleApp.KietLG", "SchoolMedicalManagement.SoapClients.ConsoleApp.KietLG\SchoolMedicalManagement.SoapClients.ConsoleApp.KietLG.csproj", "{96225E5C-C199-4B19-A1F5-EEE9C052ABA5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2410E90-FD94-D733-E977-1746FE51B4C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2410E90-FD94-D733-E977-1746FE51B4C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2410E90-FD94-D733-E977-1746FE51B4C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2410E90-FD94-D733-E977-1746FE51B4C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38E04FF4-4362-C74B-8F43-94996E8BDF13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38E04FF4-4362-C74B-8F43-94996E8BDF13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38E04FF4-4362-C74B-8F43-94996E8BDF13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38E04FF4-4362-C74B-8F43-94996E8BDF13}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E646E415-C727-4004-A1F6-219734E74A49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E646E415-C727-4004-A1F6-219734E74A49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E646E415-C727-4004-A1F6-219734E74A49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E646E415-C727-4004-A1F6-219734E74A49}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96225E5C-C199-4B19-A1F5-EEE9C052ABA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96225E5C-C199-4B19-A1F5-EEE9C052ABA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96225E5C-C199-4B19-A1F5-EEE9C052ABA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96225E5C-C199-4B19-A1F5-EEE9C052ABA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E0B10FC3-EDF5-4311-B82E-E4FD210730DE}
+	EndGlobalSection
+EndGlobal
